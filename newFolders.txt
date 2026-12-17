@@ -1,0 +1,190 @@
+Audio-Video: 
+     AstonHinemoa3DBouncingBallAnimation.mov
+
+Image: 
+     AstonHinemoaLego.jpg
+     AstonHinemoaLegoFigureCheckIn.jpg
+     AstonHinemoaLegoFigureCheckIn.png
+     AstonHinemoaSketchbookFinal1.JPG
+     AstonHinemoaSketchbookFinal2.JPG
+     AstonHinemoaSketchbookFinal3.JPG
+     AstonHinemoaSketchbookFinal4.JPG
+     LegUVPaint copy.jpg
+     UVs/HeadUVPaint.jpg
+     UVs/HeadUVPaint.jpg~
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.1.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.10.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.100.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.101.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.102.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.103.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.104.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.105.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.106.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.107.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.108.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.109.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.11.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.110.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.111.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.112.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.113.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.114.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.115.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.116.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.117.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.118.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.119.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.12.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.120.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.121.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.122.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.123.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.124.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.125.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.13.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.14.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.15.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.16.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.17.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.18.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.19.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.2.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.20.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.21.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.22.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.23.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.24.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.25.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.26.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.27.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.28.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.29.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.3.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.30.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.31.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.32.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.33.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.34.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.35.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.36.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.37.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.38.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.39.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.4.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.40.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.41.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.42.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.43.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.44.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.45.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.46.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.47.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.48.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.49.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.5.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.50.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.51.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.52.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.53.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.54.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.55.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.56.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.57.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.58.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.59.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.6.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.60.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.61.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.62.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.63.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.64.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.65.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.66.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.67.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.68.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.69.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.7.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.70.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.71.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.72.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.73.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.74.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.75.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.76.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.77.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.78.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.79.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.8.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.80.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.81.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.82.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.83.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.84.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.85.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.86.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.87.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.88.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.89.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.9.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.90.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.91.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.92.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.93.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.94.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.95.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.96.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.97.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.98.png
+     bouncing ball/AstonHinemoa3DBouncingBallAnimation.99.png
+     lego/AstonHinemoaLego.jpg
+     lego/AstonHinemoaLego1.jpg
+     lego/AstonHinemoaLegoFinal.jpg
+     lego/ChatGPT Image Feb 17, 2026, 04_58_55 PM.png
+     lego/LegoDraft.jpg
+     lego/UVs/ArmUV.jpg
+     lego/UVs/BodyUV.jpg~
+     lego/UVs/BodyUVPaint.jpg
+     lego/UVs/BodyUVPaint.jpg~
+     lego/UVs/BodyUVPainted.jpg
+     lego/UVs/BodyUVPainted.jpg~
+     lego/UVs/HandUV.jpg
+     lego/UVs/HeadUV.jpg~
+     lego/UVs/HeadUVPaint.jpg
+     lego/UVs/HeadUVPaint.jpg~
+     lego/UVs/HipUV.jpg
+     lego/UVs/LegUV.jpg
+     lego/UVs/LegUVPaint.jpg
+     lego/UVs/LegUVPaint.jpg~
+     lego/UVs/NewLegUV.jpg
+     lego/UVs/NewLegUV.jpg~
+     lego/UVs/WristUV.jpg
+     lego/UVs/fingerprints.webp
+     lego/lego_draft.jpg
+     lego/paris-purple-track-summer-2024-260nw-2465249639.webp
+     sketches/AstonHinemoaFirstSubmission.JPG
+     sketches/AstonHinemoaProp.png
+     sketches/AstonHinemoaSketchbook1.JPG
+     sketches/AstonHinemoaSketchbook2.JPG
+     sketches/AstonHinemoaSketchbook3.JPG
+     sketches/AstonHinemoaSketchbook4.JPG
+     sketches/Prop.JPG
+     sketches/Reference.png
+
+Other: 
+     .DS_Store
+     LegUVPaint copy_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx
+     bouncing ball/.DS_Store
+     lego/.DS_Store
+     lego/.mayaSwatches/ChatGPT Image Feb 17, 2026, 04_58_55 PM.png_hcm.swatch
+     lego/ChatGPT Image Feb 17, 2026, 04_58_55 PM_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx
+     lego/UVs/.DS_Store
+     lego/UVs/BodyUVPaint_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx
+     lego/UVs/BodyUVPainted_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx
+     lego/UVs/HeadUVPaint.jpg-autosave.kra
+     lego/UVs/HeadUVPaint_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx
+     lego/UVs/LegUVPaint_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx
+     lego/legooo copy.mb
+     lego/legooo.mb
+     legooo.mb
+
