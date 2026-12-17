@@ -135,7 +135,7 @@ int main() {
     }
 
     // 1. Scan — Looks through all your files, reads info about them (name, type), then shows how the given folder looks
-    ofstream outFile("/Users/hinemoaaston/Documents/cs 235/FreeCodingProject/originalFolder.txt");
+    ofstream outFile("originalFolder.txt");
     if (!outFile) {
         cerr << "Error finding \"originalFolder.txt\"" << endl;
         return 1;
@@ -152,7 +152,7 @@ int main() {
 
     // 4. Preview first — Before moving anything, it shows you exactly what it's going to do so you don't accidentally lose files
     cout << "\nFetching preview" << "\n";
-    ofstream outFile2("/Users/hinemoaaston/Documents/cs 235/FreeCodingProject/newFolders.txt");
+    ofstream outFile2("newFolders.txt");
     if (!outFile2) {
         cerr << "Error finding \"newFolders.txt\"" << endl;
         return 1;
